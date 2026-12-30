@@ -1,0 +1,37 @@
+{
+  "name": "sixday",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A six-day gym and diet plan you can follow set by set. Built from a spreadsheet.",
+  "author": "Bhaveet Kumar",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "import": "node scripts/import.ts",
+    "check:videos": "node scripts/check-videos.ts",
+    "icons": "node scripts/icons.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "test:browser": "node scripts/browser.ts",
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p core"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

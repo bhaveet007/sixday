@@ -1,0 +1,1809 @@
+{
+  "schema": 1,
+  "title": "Women's 6-day gym plan",
+  "summary": "Monday to Saturday at the gym, Sunday rest. About 60-70 minutes a day.",
+  "days": [
+    {
+      "weekday": 0,
+      "focus": "Glutes and hamstrings",
+      "note": "",
+      "exercises": [
+        {
+          "slot": 1,
+          "moves": {
+            "main": {
+              "name": "Barbell Hip Thrust",
+              "video": "Zp26q4BY5HE"
+            },
+            "easier": {
+              "name": "Glute Bridge",
+              "video": "sh63qy5EV_8"
+            },
+            "harder": {
+              "name": "Single Leg Hip Thrust",
+              "video": "L4nTaesNm0E"
+            }
+          },
+          "worksOn": "Glutes",
+          "sets": 4,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "Squeeze 2 sec at the top",
+          "rest": {
+            "raw": "90 sec",
+            "seconds": 90
+          }
+        },
+        {
+          "slot": 2,
+          "moves": {
+            "main": {
+              "name": "Romanian Deadlift",
+              "video": "ZEnWV4kguKc"
+            },
+            "easier": {
+              "name": "Dumbbell Romanian Deadlift",
+              "video": "hQgFixeXdZo"
+            },
+            "harder": {
+              "name": "Single Leg Romanian Deadlift",
+              "video": "Zfr6wizR8rs"
+            }
+          },
+          "worksOn": "Hamstrings, glutes",
+          "sets": 3,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "1 sec stretch at the bottom",
+          "rest": {
+            "raw": "90 sec",
+            "seconds": 90
+          }
+        },
+        {
+          "slot": 3,
+          "moves": {
+            "main": {
+              "name": "Lying Leg Curl",
+              "video": "QjNFk4F5dAs"
+            },
+            "easier": {
+              "name": "Stability Ball Leg Curl",
+              "video": "WNB90xXLEOg"
+            },
+            "harder": {
+              "name": "Seated Leg Curl",
+              "video": "t9sTSr-JYSs"
+            }
+          },
+          "worksOn": "Hamstrings",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 4,
+          "moves": {
+            "main": {
+              "name": "Cable Glute Kickback",
+              "video": "5jJNfIlKTmg"
+            },
+            "easier": {
+              "name": "Donkey Kick",
+              "video": "QreOl2tgC-8"
+            },
+            "harder": {
+              "name": "Smith Machine Reverse Lunge",
+              "video": "bMNZAlCi11w"
+            }
+          },
+          "worksOn": "Glutes",
+          "sets": 3,
+          "target": {
+            "raw": "12 each leg",
+            "kind": "reps",
+            "low": 12,
+            "high": 12,
+            "scope": "each leg"
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 5,
+          "moves": {
+            "main": {
+              "name": "Hip Abduction Machine",
+              "video": "Nw09BzZPyVs"
+            },
+            "easier": {
+              "name": "Banded Lateral Walk",
+              "video": "5VtGyiddPh4"
+            },
+            "harder": {
+              "name": "Cable Hip Abduction",
+              "video": "pvnR8CDb4BU"
+            }
+          },
+          "worksOn": "Side glutes",
+          "sets": 3,
+          "target": {
+            "raw": "15-20",
+            "kind": "reps",
+            "low": 15,
+            "high": 20,
+            "scope": null
+          },
+          "pause": "1 sec hold open",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 6,
+          "moves": {
+            "main": {
+              "name": "Plank",
+              "video": "A2b2EmIg0dA"
+            },
+            "easier": {
+              "name": "Knee Plank",
+              "video": "Of0YDiN9p00"
+            },
+            "harder": {
+              "name": "Plank Shoulder Taps",
+              "video": "amA9sc6dmH0"
+            }
+          },
+          "worksOn": "Core",
+          "sets": 3,
+          "target": {
+            "raw": "30-45 sec",
+            "kind": "time",
+            "low": 30,
+            "high": 45,
+            "scope": null
+          },
+          "pause": "Steady hold",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        }
+      ]
+    },
+    {
+      "weekday": 1,
+      "focus": "Shoulders, chest and triceps",
+      "note": "",
+      "exercises": [
+        {
+          "slot": 1,
+          "moves": {
+            "main": {
+              "name": "Dumbbell Shoulder Press",
+              "video": "rO_iEImwHyo"
+            },
+            "easier": {
+              "name": "Machine Shoulder Press",
+              "video": "3R14MnZbcpw"
+            },
+            "harder": {
+              "name": "Arnold Press",
+              "video": "Tux8PGVa9wQ"
+            }
+          },
+          "worksOn": "Shoulders",
+          "sets": 3,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "No pause, 2 sec down",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 2,
+          "moves": {
+            "main": {
+              "name": "Dumbbell Bench Press",
+              "video": "5Y3VZsLb1Ys"
+            },
+            "easier": {
+              "name": "Machine Chest Press",
+              "video": "P8Hx90LdGH4"
+            },
+            "harder": {
+              "name": "Incline Dumbbell Press",
+              "video": "OC7Qs_SAO2E"
+            }
+          },
+          "worksOn": "Chest",
+          "sets": 3,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "1 sec at the bottom",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 3,
+          "moves": {
+            "main": {
+              "name": "Dumbbell Lateral Raise",
+              "video": "pgrWjBfaFe8"
+            },
+            "easier": {
+              "name": "Seated Lateral Raise",
+              "video": "oNTeBXvdIkM"
+            },
+            "harder": {
+              "name": "Cable Lateral Raise",
+              "video": "BGw_YA3KiHs"
+            }
+          },
+          "worksOn": "Side shoulders",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec at the top",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 4,
+          "moves": {
+            "main": {
+              "name": "Incline Push Up",
+              "video": "cfns5VDVVvk"
+            },
+            "easier": {
+              "name": "Knee Push Up",
+              "video": "lFR1GWy1Dcs"
+            },
+            "harder": {
+              "name": "Push Up",
+              "video": "bt5b9x9N0KU"
+            }
+          },
+          "worksOn": "Chest, triceps",
+          "sets": 3,
+          "target": {
+            "raw": "8-12",
+            "kind": "reps",
+            "low": 8,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "No pause, 2 sec down",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 5,
+          "moves": {
+            "main": {
+              "name": "Triceps Rope Pushdown",
+              "video": "n2FSCB4vRSA"
+            },
+            "easier": {
+              "name": "Bench Dips",
+              "video": "0326dy_-CzM"
+            },
+            "harder": {
+              "name": "Overhead Triceps Extension",
+              "video": "fYqswDVbJDg"
+            }
+          },
+          "worksOn": "Triceps",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 6,
+          "moves": {
+            "main": {
+              "name": "Dead Bug",
+              "video": "GbSC02oU3To"
+            },
+            "easier": {
+              "name": "Lying Toe Taps",
+              "video": "A5H4t2ZMos8"
+            },
+            "harder": {
+              "name": "Hollow Hold",
+              "video": "FYojATjHStg"
+            }
+          },
+          "worksOn": "Core",
+          "sets": 3,
+          "target": {
+            "raw": "10 each side",
+            "kind": "reps",
+            "low": 10,
+            "high": 10,
+            "scope": "each side"
+          },
+          "pause": "1 sec reach",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        }
+      ]
+    },
+    {
+      "weekday": 2,
+      "focus": "Quads and calves",
+      "note": "",
+      "exercises": [
+        {
+          "slot": 1,
+          "moves": {
+            "main": {
+              "name": "Goblet Squat",
+              "video": "gm4ln6PO4rc"
+            },
+            "easier": {
+              "name": "Bodyweight Box Squat",
+              "video": "7LpLZOdz68A"
+            },
+            "harder": {
+              "name": "Barbell Back Squat",
+              "video": "aOzrA4FgnM0"
+            }
+          },
+          "worksOn": "Quads, glutes",
+          "sets": 4,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "1 sec at the bottom",
+          "rest": {
+            "raw": "90 sec",
+            "seconds": 90
+          }
+        },
+        {
+          "slot": 2,
+          "moves": {
+            "main": {
+              "name": "Leg Press",
+              "video": "K5n2vg3oZa4"
+            },
+            "easier": {
+              "name": "Wall Sit",
+              "video": "JaZNYM3zAP0"
+            },
+            "harder": {
+              "name": "Single Leg Press",
+              "video": "x4vaHXRfKrg"
+            }
+          },
+          "worksOn": "Quads, glutes",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "No pause, 2 sec down",
+          "rest": {
+            "raw": "90 sec",
+            "seconds": 90
+          }
+        },
+        {
+          "slot": 3,
+          "moves": {
+            "main": {
+              "name": "Walking Lunge",
+              "video": "Pbmj6xPo-Hw"
+            },
+            "easier": {
+              "name": "Reverse Lunge",
+              "video": "xrPteyQLGAo"
+            },
+            "harder": {
+              "name": "Dumbbell Walking Lunge",
+              "video": "kRzcRkKy1ns"
+            }
+          },
+          "worksOn": "Quads, glutes",
+          "sets": 3,
+          "target": {
+            "raw": "10 each leg",
+            "kind": "reps",
+            "low": 10,
+            "high": 10,
+            "scope": "each leg"
+          },
+          "pause": "No pause, steady steps",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 4,
+          "moves": {
+            "main": {
+              "name": "Leg Extension",
+              "video": "ljO4jkwv8wQ"
+            },
+            "easier": {
+              "name": "Straight Leg Raise",
+              "video": "U4L_6JEv9Jg"
+            },
+            "harder": {
+              "name": "Single Leg Extension",
+              "video": "82IuSLk5zNc"
+            }
+          },
+          "worksOn": "Quads",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec at the top",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 5,
+          "moves": {
+            "main": {
+              "name": "Step Up",
+              "video": "T7PT5nVHE6s"
+            },
+            "easier": {
+              "name": "Low Step Up",
+              "video": "vBfVQ9A_Evo"
+            },
+            "harder": {
+              "name": "Dumbbell Step Up",
+              "video": "DxUNi119Qzs"
+            }
+          },
+          "worksOn": "Quads, glutes",
+          "sets": 3,
+          "target": {
+            "raw": "10 each leg",
+            "kind": "reps",
+            "low": 10,
+            "high": 10,
+            "scope": "each leg"
+          },
+          "pause": "No pause, 2 sec down",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 6,
+          "moves": {
+            "main": {
+              "name": "Standing Calf Raise",
+              "video": "30ygzcJw4v4"
+            },
+            "easier": {
+              "name": "Seated Calf Raise",
+              "video": "BxfKOyI8sUg"
+            },
+            "harder": {
+              "name": "Single Leg Calf Raise",
+              "video": "qPd73snQfUs"
+            }
+          },
+          "worksOn": "Calves",
+          "sets": 3,
+          "target": {
+            "raw": "15-20",
+            "kind": "reps",
+            "low": 15,
+            "high": 20,
+            "scope": null
+          },
+          "pause": "1 sec at the top",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        }
+      ]
+    },
+    {
+      "weekday": 3,
+      "focus": "Back and biceps",
+      "note": "",
+      "exercises": [
+        {
+          "slot": 1,
+          "moves": {
+            "main": {
+              "name": "Lat Pulldown",
+              "video": "AOpi-p0cJkc"
+            },
+            "easier": {
+              "name": "Resistance Band Lat Pulldown",
+              "video": "84D8bVJWB3s"
+            },
+            "harder": {
+              "name": "Assisted Pull Up",
+              "video": "gx0RWT7WbmA"
+            }
+          },
+          "worksOn": "Back",
+          "sets": 4,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 2,
+          "moves": {
+            "main": {
+              "name": "Seated Cable Row",
+              "video": "vwHG9Jfu4sw"
+            },
+            "easier": {
+              "name": "Chest Supported Dumbbell Row",
+              "video": "ro2vfHfD0DQ"
+            },
+            "harder": {
+              "name": "One Arm Dumbbell Row",
+              "video": "dFzUjzfih7k"
+            }
+          },
+          "worksOn": "Mid back",
+          "sets": 3,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 3,
+          "moves": {
+            "main": {
+              "name": "Face Pull",
+              "video": "3pToT5_DUiY"
+            },
+            "easier": {
+              "name": "Band Pull Apart",
+              "video": "stwYTTPXubo"
+            },
+            "harder": {
+              "name": "Rear Delt Fly",
+              "video": "d1QEddtoOq0"
+            }
+          },
+          "worksOn": "Rear shoulders",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 4,
+          "moves": {
+            "main": {
+              "name": "Dumbbell Bicep Curl",
+              "video": "XE_pHwbst04"
+            },
+            "easier": {
+              "name": "Cable Bicep Curl",
+              "video": "NFzTWp2qpiE"
+            },
+            "harder": {
+              "name": "Hammer Curl",
+              "video": "8XLxfXROrTo"
+            }
+          },
+          "worksOn": "Biceps",
+          "sets": 3,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "No pause, 2 sec down",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 5,
+          "moves": {
+            "main": {
+              "name": "Back Extension",
+              "video": "ph3pddpKzzw"
+            },
+            "easier": {
+              "name": "Superman",
+              "video": "cZxtPxeR2H8"
+            },
+            "harder": {
+              "name": "Weighted Back Extension",
+              "video": "35bNc5U1rIw"
+            }
+          },
+          "worksOn": "Lower back, glutes",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec at the top",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 6,
+          "moves": {
+            "main": {
+              "name": "Bird Dog",
+              "video": "xEDnlOxeJH4"
+            },
+            "easier": {
+              "name": "Cat Cow",
+              "video": "1Y0YjXS9sKI"
+            },
+            "harder": {
+              "name": "Side Plank",
+              "video": "NXr4Fw8q60o"
+            }
+          },
+          "worksOn": "Core, lower back",
+          "sets": 3,
+          "target": {
+            "raw": "10 each side",
+            "kind": "reps",
+            "low": 10,
+            "high": 10,
+            "scope": "each side"
+          },
+          "pause": "2 sec hold",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        }
+      ]
+    },
+    {
+      "weekday": 4,
+      "focus": "Glutes and inner thighs",
+      "note": "",
+      "exercises": [
+        {
+          "slot": 1,
+          "moves": {
+            "main": {
+              "name": "Dumbbell Sumo Deadlift",
+              "video": "De9OUZz5W_I"
+            },
+            "easier": {
+              "name": "Kettlebell Sumo Deadlift",
+              "video": "odS65TnXgU0"
+            },
+            "harder": {
+              "name": "Barbell Sumo Deadlift",
+              "video": "JbY72Him34Q"
+            }
+          },
+          "worksOn": "Glutes, inner thighs",
+          "sets": 4,
+          "target": {
+            "raw": "8-10",
+            "kind": "reps",
+            "low": 8,
+            "high": 10,
+            "scope": null
+          },
+          "pause": "Reset 1-2 sec on the floor",
+          "rest": {
+            "raw": "120 sec",
+            "seconds": 120
+          }
+        },
+        {
+          "slot": 2,
+          "moves": {
+            "main": {
+              "name": "Bulgarian Split Squat",
+              "video": "SkNsa3eBwLA"
+            },
+            "easier": {
+              "name": "Split Squat",
+              "video": "VncTA2oFMuo"
+            },
+            "harder": {
+              "name": "Dumbbell Bulgarian Split Squat",
+              "video": "Fmjj7wFJWRE"
+            }
+          },
+          "worksOn": "Glutes, quads",
+          "sets": 3,
+          "target": {
+            "raw": "10 each leg",
+            "kind": "reps",
+            "low": 10,
+            "high": 10,
+            "scope": "each leg"
+          },
+          "pause": "1 sec at the bottom",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 3,
+          "moves": {
+            "main": {
+              "name": "Cable Pull Through",
+              "video": "yXopOhzEoeo"
+            },
+            "easier": {
+              "name": "Banded Good Morning",
+              "video": "CTRaCzE8pWU"
+            },
+            "harder": {
+              "name": "Kettlebell Romanian Deadlift",
+              "video": "M6fGnnNR4bQ"
+            }
+          },
+          "worksOn": "Glutes",
+          "sets": 3,
+          "target": {
+            "raw": "12-15",
+            "kind": "reps",
+            "low": 12,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 4,
+          "moves": {
+            "main": {
+              "name": "Curtsy Lunge",
+              "video": "cVYnf2CFO9M"
+            },
+            "easier": {
+              "name": "Side Lunge",
+              "video": "rvqLVxYqEvo"
+            },
+            "harder": {
+              "name": "Dumbbell Curtsy Lunge",
+              "video": "RvDcKx9KsD8"
+            }
+          },
+          "worksOn": "Side glutes",
+          "sets": 3,
+          "target": {
+            "raw": "10 each leg",
+            "kind": "reps",
+            "low": 10,
+            "high": 10,
+            "scope": "each leg"
+          },
+          "pause": "No pause, controlled",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 5,
+          "moves": {
+            "main": {
+              "name": "Frog Pump",
+              "video": "Ib_4SUO-_Hs"
+            },
+            "easier": {
+              "name": "Clamshell",
+              "video": "gFyIjunfbbg"
+            },
+            "harder": {
+              "name": "Barbell Frog Pump",
+              "video": "SrCtWRsiGGQ"
+            }
+          },
+          "worksOn": "Glutes",
+          "sets": 3,
+          "target": {
+            "raw": "20",
+            "kind": "reps",
+            "low": 20,
+            "high": 20,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 6,
+          "moves": {
+            "main": {
+              "name": "Hip Adduction Machine",
+              "video": "CjAVezAggkI"
+            },
+            "easier": {
+              "name": "Side Lying Leg Raise",
+              "video": "DA4FVJH2PnU"
+            },
+            "harder": {
+              "name": "Copenhagen Plank",
+              "video": "5Hs7AfiMXgs"
+            }
+          },
+          "worksOn": "Inner thighs",
+          "sets": 3,
+          "target": {
+            "raw": "15",
+            "kind": "reps",
+            "low": 15,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "1 sec squeeze",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        }
+      ]
+    },
+    {
+      "weekday": 5,
+      "focus": "Full body and cardio",
+      "note": "",
+      "exercises": [
+        {
+          "slot": 1,
+          "moves": {
+            "main": {
+              "name": "Kettlebell Swing",
+              "video": "LBhaLLc153A"
+            },
+            "easier": {
+              "name": "Kettlebell Deadlift",
+              "video": "hinonqqzatk"
+            },
+            "harder": {
+              "name": "Dumbbell Snatch",
+              "video": "0yd9443Y-fg"
+            }
+          },
+          "worksOn": "Glutes, full body",
+          "sets": 3,
+          "target": {
+            "raw": "15",
+            "kind": "reps",
+            "low": 15,
+            "high": 15,
+            "scope": null
+          },
+          "pause": "No pause, keep it flowing",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 2,
+          "moves": {
+            "main": {
+              "name": "Dumbbell Thruster",
+              "video": "-rHJkjHUbmo"
+            },
+            "easier": {
+              "name": "Dumbbell Squat",
+              "video": "v_c67Omje48"
+            },
+            "harder": {
+              "name": "Barbell Thruster",
+              "video": "Zvt5-mugUco"
+            }
+          },
+          "worksOn": "Full body",
+          "sets": 3,
+          "target": {
+            "raw": "10-12",
+            "kind": "reps",
+            "low": 10,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "No pause",
+          "rest": {
+            "raw": "75 sec",
+            "seconds": 75
+          }
+        },
+        {
+          "slot": 3,
+          "moves": {
+            "main": {
+              "name": "Medicine Ball Slam",
+              "video": "6vXHh-Lhb2o"
+            },
+            "easier": {
+              "name": "Medicine Ball Chest Pass",
+              "video": "e-zHTwXA8mE"
+            },
+            "harder": {
+              "name": "Battle Ropes",
+              "video": "zw0OMi00X5g"
+            }
+          },
+          "worksOn": "Full body",
+          "sets": 3,
+          "target": {
+            "raw": "12",
+            "kind": "reps",
+            "low": 12,
+            "high": 12,
+            "scope": null
+          },
+          "pause": "No pause",
+          "rest": {
+            "raw": "60 sec",
+            "seconds": 60
+          }
+        },
+        {
+          "slot": 4,
+          "moves": {
+            "main": {
+              "name": "Mountain Climber",
+              "video": "ZhiCSdOVJp0"
+            },
+            "easier": {
+              "name": "Incline Mountain Climber",
+              "video": "AJsk1SP1q4w"
+            },
+            "harder": {
+              "name": "Burpee",
+              "video": "qLBImHhCXSw"
+            }
+          },
+          "worksOn": "Core, cardio",
+          "sets": 3,
+          "target": {
+            "raw": "30 sec",
+            "kind": "time",
+            "low": 30,
+            "high": 30,
+            "scope": null
+          },
+          "pause": "No pause",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 5,
+          "moves": {
+            "main": {
+              "name": "Russian Twist",
+              "video": "wkD8rjkodUI"
+            },
+            "easier": {
+              "name": "Lying Heel Taps",
+              "video": "cxnem9LfnZQ"
+            },
+            "harder": {
+              "name": "Weighted Russian Twist",
+              "video": "Yg47UxxV9Vc"
+            }
+          },
+          "worksOn": "Waist, core",
+          "sets": 3,
+          "target": {
+            "raw": "20 total",
+            "kind": "reps",
+            "low": 20,
+            "high": 20,
+            "scope": "total"
+          },
+          "pause": "No pause, controlled",
+          "rest": {
+            "raw": "45 sec",
+            "seconds": 45
+          }
+        },
+        {
+          "slot": 6,
+          "moves": {
+            "main": {
+              "name": "Incline Treadmill Walk",
+              "video": "9ccVxEvWtpA"
+            },
+            "easier": {
+              "name": "Stationary Bike",
+              "video": "NwwDBARCGgo"
+            },
+            "harder": {
+              "name": "Stair Climber Machine",
+              "video": "Zn1O9LcKW9E"
+            }
+          },
+          "worksOn": "Cardio",
+          "sets": 1,
+          "target": {
+            "raw": "20 min",
+            "kind": "time",
+            "low": 1200,
+            "high": 1200,
+            "scope": null
+          },
+          "pause": "Steady pace",
+          "rest": {
+            "raw": "Not needed",
+            "seconds": null
+          }
+        }
+      ]
+    },
+    {
+      "weekday": 6,
+      "focus": "Rest",
+      "note": "Easy walk or light stretching",
+      "exercises": []
+    }
+  ],
+  "warmup": {
+    "title": "Do This Warm Up Before Your Workouts | Quick Warm Up Routine",
+    "video": "-p0PA9Zt8zk",
+    "text": "5-8 minutes: easy walk or cycle, then the warm-up video below. Do 1-2 light sets before your first exercise."
+  },
+  "cooldown": {
+    "title": "10 Min. Full Body Stretch | Cool Down & Recover | Do this after every Workout",
+    "video": "IlHgLYdt3kc"
+  },
+  "guide": [
+    {
+      "title": "Before and after each workout",
+      "items": [
+        {
+          "label": "Warm-up",
+          "text": "5-8 minutes: easy walk or cycle, then the warm-up video below. Do 1-2 light sets before your first exercise."
+        }
+      ]
+    },
+    {
+      "title": "How to follow the plan",
+      "items": [
+        {
+          "label": "Between reps",
+          "text": "The \"Pause between reps\" column shows how long to hold or stop between two reps. Lower the weight slowly, about 2 seconds, on every rep."
+        },
+        {
+          "label": "Between sets",
+          "text": "Rest for the time shown before starting the next set."
+        },
+        {
+          "label": "Choosing weight",
+          "text": "The last 2 reps should feel hard, with good form. When you reach the top of the rep range in every set, add 1-2.5 kg next time."
+        },
+        {
+          "label": "Beginners",
+          "text": "Weeks 1-2: use the easier variation and do 2 sets of each exercise. Then move to the full plan."
+        },
+        {
+          "label": "Easier week",
+          "text": "Every 5th or 6th week, use lighter weights and do fewer sets."
+        },
+        {
+          "label": "Stop if",
+          "text": "You feel sharp pain, dizziness or chest pain. Get it checked before training again."
+        }
+      ]
+    },
+    {
+      "title": "Important",
+      "items": [
+        {
+          "label": "Check first",
+          "text": "This is a general plan for a healthy adult. Speak to a doctor or dietitian first if you are pregnant, recently had a baby, or have PCOS, thyroid, diabetes, kidney, heart or joint problems."
+        }
+      ]
+    }
+  ],
+  "diet": {
+    "days": [
+      {
+        "weekday": 0,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "2 boiled eggs, 2 egg whites, 2 brown bread toast",
+              "kcal": 330,
+              "protein": 26
+            },
+            "veg": {
+              "text": "2 moong dal chilla stuffed with 50 g paneer",
+              "kcal": 335,
+              "protein": 19
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "1 apple, 10 almonds",
+              "kcal": 165,
+              "protein": 3
+            },
+            "veg": {
+              "text": "1 apple, 10 almonds",
+              "kcal": 165,
+              "protein": 3
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "2 roti, 1 bowl dal, sabzi, salad, curd",
+              "kcal": 610,
+              "protein": 26
+            },
+            "veg": {
+              "text": "2 roti, 1 bowl dal, sabzi, salad, curd",
+              "kcal": 610,
+              "protein": 26
+            }
+          },
+          {
+            "name": "Pre-workout",
+            "egg": {
+              "text": "1 banana, black coffee (no sugar)",
+              "kcal": 105,
+              "protein": 1
+            },
+            "veg": {
+              "text": "1 banana, black coffee (no sugar)",
+              "kcal": 105,
+              "protein": 1
+            }
+          },
+          {
+            "name": "Post-workout",
+            "egg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            },
+            "veg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "2-egg bhurji, 2 roti, salad",
+              "kcal": 460,
+              "protein": 22
+            },
+            "veg": {
+              "text": "100 g paneer bhurji, 2 roti, salad",
+              "kcal": 605,
+              "protein": 27
+            }
+          }
+        ]
+      },
+      {
+        "weekday": 1,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "Oats in milk, 2 boiled eggs",
+              "kcal": 445,
+              "protein": 26
+            },
+            "veg": {
+              "text": "Oats in milk with 1 tbsp peanut butter",
+              "kcal": 395,
+              "protein": 16
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "1 bowl sprouts chaat",
+              "kcal": 100,
+              "protein": 7
+            },
+            "veg": {
+              "text": "1 bowl sprouts chaat",
+              "kcal": 100,
+              "protein": 7
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "1 bowl rice, 1 bowl rajma, salad, curd",
+              "kcal": 520,
+              "protein": 20
+            },
+            "veg": {
+              "text": "1 bowl rice, 1 bowl rajma, salad, curd",
+              "kcal": 520,
+              "protein": 20
+            }
+          },
+          {
+            "name": "Pre-workout",
+            "egg": {
+              "text": "1 banana",
+              "kcal": 105,
+              "protein": 1
+            },
+            "veg": {
+              "text": "1 banana",
+              "kcal": 105,
+              "protein": 1
+            }
+          },
+          {
+            "name": "Post-workout",
+            "egg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            },
+            "veg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "Egg curry (2 eggs), 2 roti, salad",
+              "kcal": 505,
+              "protein": 22
+            },
+            "veg": {
+              "text": "Tofu curry (100 g), 2 roti, salad",
+              "kcal": 480,
+              "protein": 22
+            }
+          }
+        ]
+      },
+      {
+        "weekday": 2,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "3-egg-white and 1-egg omelette, 2 toast",
+              "kcal": 320,
+              "protein": 23
+            },
+            "veg": {
+              "text": "1 bowl vegetable poha with peanuts, 1 glass milk",
+              "kcal": 475,
+              "protein": 17
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "1 bowl curd with fruit",
+              "kcal": 190,
+              "protein": 6
+            },
+            "veg": {
+              "text": "1 bowl curd with fruit",
+              "kcal": 190,
+              "protein": 6
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "2 roti, soya chunk curry (30 g dry), salad, chaas",
+              "kcal": 505,
+              "protein": 27
+            },
+            "veg": {
+              "text": "2 roti, soya chunk curry (30 g dry), salad, chaas",
+              "kcal": 505,
+              "protein": 27
+            }
+          },
+          {
+            "name": "Pre-workout",
+            "egg": {
+              "text": "1 banana",
+              "kcal": 105,
+              "protein": 1
+            },
+            "veg": {
+              "text": "1 banana",
+              "kcal": 105,
+              "protein": 1
+            }
+          },
+          {
+            "name": "Post-workout",
+            "egg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            },
+            "veg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "1 bowl dal, 2 boiled eggs, 1 bowl rice, sabzi",
+              "kcal": 585,
+              "protein": 28
+            },
+            "veg": {
+              "text": "1 bowl dal, 50 g paneer, 1 bowl rice, sabzi",
+              "kcal": 585,
+              "protein": 24
+            }
+          }
+        ]
+      },
+      {
+        "weekday": 3,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "3 idli, sambar, 2 boiled eggs",
+              "kcal": 445,
+              "protein": 24
+            },
+            "veg": {
+              "text": "3 idli, sambar, 1 glass milk",
+              "kcal": 450,
+              "protein": 19
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "30 g roasted chana",
+              "kcal": 110,
+              "protein": 6
+            },
+            "veg": {
+              "text": "30 g roasted chana",
+              "kcal": 110,
+              "protein": 6
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "2 roti, 1 bowl chole, salad, curd",
+              "kcal": 565,
+              "protein": 24
+            },
+            "veg": {
+              "text": "2 roti, 1 bowl chole, salad, curd",
+              "kcal": 565,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Pre-workout",
+            "egg": {
+              "text": "1 apple with 1 tbsp peanut butter",
+              "kcal": 190,
+              "protein": 4
+            },
+            "veg": {
+              "text": "1 apple with 1 tbsp peanut butter",
+              "kcal": 190,
+              "protein": 4
+            }
+          },
+          {
+            "name": "Post-workout",
+            "egg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            },
+            "veg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "2 egg rolls: 2 eggs, 2 roti, vegetables",
+              "kcal": 530,
+              "protein": 24
+            },
+            "veg": {
+              "text": "2 paneer rolls: 100 g paneer, 2 roti, vegetables",
+              "kcal": 675,
+              "protein": 29
+            }
+          }
+        ]
+      },
+      {
+        "weekday": 4,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "2 besan chilla, 2 egg whites",
+              "kcal": 235,
+              "protein": 16
+            },
+            "veg": {
+              "text": "2 besan chilla, 1 bowl curd",
+              "kcal": 295,
+              "protein": 14
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "1 apple, 10 almonds",
+              "kcal": 165,
+              "protein": 3
+            },
+            "veg": {
+              "text": "1 apple, 10 almonds",
+              "kcal": 165,
+              "protein": 3
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "1 bowl rice, 1 bowl dal, sabzi, 2 boiled eggs, salad",
+              "kcal": 615,
+              "protein": 29
+            },
+            "veg": {
+              "text": "1 bowl rice, 1 bowl dal, sabzi, 50 g paneer, salad",
+              "kcal": 615,
+              "protein": 26
+            }
+          },
+          {
+            "name": "Pre-workout",
+            "egg": {
+              "text": "1 banana, black coffee (no sugar)",
+              "kcal": 105,
+              "protein": 1
+            },
+            "veg": {
+              "text": "1 banana, black coffee (no sugar)",
+              "kcal": 105,
+              "protein": 1
+            }
+          },
+          {
+            "name": "Post-workout",
+            "egg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            },
+            "veg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "2 roti, 2-egg masala omelette, sabzi",
+              "kcal": 530,
+              "protein": 24
+            },
+            "veg": {
+              "text": "2 roti, palak tofu (100 g), salad",
+              "kcal": 480,
+              "protein": 22
+            }
+          }
+        ]
+      },
+      {
+        "weekday": 5,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "Vegetable daliya, 2 boiled eggs",
+              "kcal": 315,
+              "protein": 18
+            },
+            "veg": {
+              "text": "Vegetable daliya, 1 glass milk",
+              "kcal": 320,
+              "protein": 14
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "1 bowl sprouts chaat",
+              "kcal": 100,
+              "protein": 7
+            },
+            "veg": {
+              "text": "1 bowl sprouts chaat",
+              "kcal": 100,
+              "protein": 7
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "2 roti, 75 g paneer sabzi, salad, chaas",
+              "kcal": 570,
+              "protein": 24
+            },
+            "veg": {
+              "text": "2 roti, 75 g paneer sabzi, salad, chaas",
+              "kcal": 570,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Pre-workout",
+            "egg": {
+              "text": "1 banana",
+              "kcal": 105,
+              "protein": 1
+            },
+            "veg": {
+              "text": "1 banana",
+              "kcal": 105,
+              "protein": 1
+            }
+          },
+          {
+            "name": "Post-workout",
+            "egg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            },
+            "veg": {
+              "text": "1 scoop whey in water",
+              "kcal": 120,
+              "protein": 24
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "Egg fried rice (2 eggs, 1 bowl rice), vegetables",
+              "kcal": 530,
+              "protein": 20
+            },
+            "veg": {
+              "text": "Soya pulao (30 g dry soya, 1 bowl rice), vegetables",
+              "kcal": 490,
+              "protein": 23
+            }
+          }
+        ]
+      },
+      {
+        "weekday": 6,
+        "meals": [
+          {
+            "name": "Breakfast",
+            "egg": {
+              "text": "2-egg French toast (2 bread), 1 glass milk",
+              "kcal": 490,
+              "protein": 27
+            },
+            "veg": {
+              "text": "2 paneer-stuffed roti (50 g paneer), curd",
+              "kcal": 525,
+              "protein": 22
+            }
+          },
+          {
+            "name": "Mid-morning",
+            "egg": {
+              "text": "1 seasonal fruit, 10 almonds",
+              "kcal": 165,
+              "protein": 3
+            },
+            "veg": {
+              "text": "1 seasonal fruit, 10 almonds",
+              "kcal": 165,
+              "protein": 3
+            }
+          },
+          {
+            "name": "Lunch",
+            "egg": {
+              "text": "1 bowl rice, 1 bowl rajma, salad, curd",
+              "kcal": 520,
+              "protein": 20
+            },
+            "veg": {
+              "text": "1 bowl rice, 1 bowl rajma, salad, curd",
+              "kcal": 520,
+              "protein": 20
+            }
+          },
+          {
+            "name": "Evening",
+            "egg": {
+              "text": "Hung curd dip with cucumber and carrot",
+              "kcal": 140,
+              "protein": 14
+            },
+            "veg": {
+              "text": "Hung curd dip with cucumber and carrot",
+              "kcal": 140,
+              "protein": 14
+            }
+          },
+          {
+            "name": "Dinner",
+            "egg": {
+              "text": "1 bowl dal, 2 roti, 2 boiled eggs, sabzi",
+              "kcal": 630,
+              "protein": 32
+            },
+            "veg": {
+              "text": "1 bowl dal, 2 roti, 50 g tofu, sabzi",
+              "kcal": 545,
+              "protein": 26
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "1 bowl = about 150 g cooked. 1 roti = about 40 g flour. Cook with 1-2 tsp oil per dish. Calories and protein are estimates.",
+      "No whey? Have 100 g low-fat paneer or 200 g hung curd instead. Egg eaters can have 4 egg whites and 1 whole egg.",
+      "To lose fat: have 1 less roti or half the rice at dinner. To gain muscle: add 1 glass of milk and 1 roti. Avoid going below about 1,400 calories without a dietitian.",
+      "Drink 2.5-3 litres of water a day. Vegetarians: ask your doctor about checking vitamin B12, vitamin D and iron.",
+      "If you train in the morning, have the banana before the gym, whey after it, then breakfast."
+    ]
+  },
+  "progressWeeks": 16
+}
