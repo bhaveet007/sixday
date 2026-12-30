@@ -1,5 +1,7 @@
 # Sixday
 
+Live: https://bhaveet007.github.io/sixday/
+
 A six-day gym and diet plan you can follow set by set, on a phone propped up in the gym. The plan comes from a spreadsheet; the app adds the parts a spreadsheet cannot do.
 
 - **Today** opens on the day's workout. The week is drawn as a loaded barbell: one plate per training day, filled in once it is done.
